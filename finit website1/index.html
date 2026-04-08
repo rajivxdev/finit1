@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>FiNIT — Finance & Investment Club</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Cursor glow -->
+<div class="cursor-glow" id="glow"></div>
+
+<!-- ═══ PRELOADER ═══ -->
+<div id="preloader">
+  <div class="pre-logo">FiNIT</div>
+  <div class="pre-tagline">Finance  Society</div>
+  <div class="pre-bar-wrap"><div class="pre-bar"></div></div>
+  <div class="pre-ticker" id="preTicker">NIFTY 24,380.50 ▲ 1.2%</div>
+</div>
+
+<!-- ═══ NAV ═══ -->
+<nav id="navbar">
+  <a href="#home" class="nav-logo">FiNIT</a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Join Us</a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" onclick="closeMobile()">Home</a>
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#team" onclick="closeMobile()">Team</a>
+  <a href="#events" onclick="closeMobile()">Events</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section id="home">
+  <div class="hero-grid"></div>
+  <div class="hero-orb orb-1"></div>
+  <div class="hero-orb orb-2"></div>
+
+  <div class="hero-eyebrow">Est. 2024 &nbsp;·&nbsp; NIT Campus</div>
+
+  <h1 class="hero-title">
+    <span class="line">Where Innovation</span>
+    <span class="line">Meet </span>
+    <span class="line">Financial literacy</span>
+  </h1>
+
+  <p class="hero-sub">
+     Welcome to FiNIT, the finance community at NIT Bhopal.
+Explore markets, learn investing, and gain practical experience through simulations, workshops, and expert talks.
+  </p>
+
+  <div class="hero-actions">
+    <a href="#events" class="btn-primary"><span>Explore Events</span></a>
+    <a href="#about" class="btn-ghost">Learn More</a>
+  </div>
+
+  <!-- Ticker tape -->
+  <div class="hero-ticker">
+    <div class="ticker-inner" id="ticker"></div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about">
+  <div class="reveal">
+    <div class="about-label">Our Vision</div>
+    <h2 class="about-heading">Finance isn't just a subject. It's a skill.</h2>
+    <p class="about-body">
+      To build a financially empowered generation by equipping students with practical knowledge and real-world skills in finance. We aim to foster confident decision-making in budgeting, saving, and investing, while encouraging financial independence, innovation, and long-term wealth creation.
+    </p>
+    <a href="#contact" class="btn-primary"><span>Become a Member</span></a>
+  </div>
+  <!-- <div class="stat-grid reveal" style="animation-delay:0.2s">
+    <div class="stat-card">
+      <div class="stat-num">200+</div>
+      <div class="stat-desc">Active Members</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">40+</div>
+      <div class="stat-desc">Events Hosted</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">12</div>
+      <div class="stat-desc">Industry Partners</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">₹5L+</div>
+      <div class="stat-desc">Simulated Portfolio</div>
+    </div>
+  </div> -->
+</section>
+
+<!-- ═══ EVENTS ═══ -->
+<section id="events">
+  <div class="section-header reveal">
+    <div>
+      <div class="section-label">What We Do</div>
+      <h2 class="section-title">Events &amp; Initiatives</h2>
+    </div>
+    <a href="#contact" class="btn-ghost">View All</a>
+  </div>
+  <div class="events-grid reveal">
+    <div class="event-card">
+      <!-- <div class="event-tag">Flagship</div> -->
+      <div class="event-title">F-invest</div>
+      <div class="event-desc">F-INVEST, FiNIT's flagship event, is a two-day finance fest held at MANIT that brings together students, industry experts, and innovators. Through competitions, sessions, and hands-on activities, it promotes financial literacy, strategic thinking, and real-world learning.</div>
+      <!-- <div class="event-meta"><span>Annually · March</span><span>All Years</span></div> -->
+    </div>
+    <div class="event-card">
+      <!-- <div class="event-tag">Workshop</div> -->
+      <div class="event-title">Budget-pe-charcha</div>
+      <div class="event-desc">Budget Pe Charcha is an interactive session where students explore the latest Indian budget, discuss key changes, and understand its impact on different sectors and the economy.</div>
+      <!-- <div class="event-meta"><span>Bi-Annual</span><span>Limited Seats</span></div> -->
+    </div>
+    <div class="event-card">
+      <!-- <div class="event-tag">Weekly</div> -->
+      <div class="event-title"> Workshop</div>
+      <div class="event-desc">F-INVEST Workshop is a hands-on session designed to build essential skills in financial planning and trading. Guided by industry experts, participants learn budgeting, portfolio management, and smart wealth-building through real-world examples and interactive activities.</div>
+      <!-- <div class="event-meta"><span>Every Friday</span><span>Open to All</span></div> -->
+    </div>
+    <div class="event-card">
+      <!-- <div class="event-tag">Competition</div> -->
+      <div class="event-title">Trade-A-Thon</div>
+      <div class="event-desc">Trade-A-Thon is an exciting stock market simulation where participants step into the role of investors, analyze trends, and make real-time trading decisions. It offers a dynamic, competitive environment that builds analytical skills and decision-making under pressure.</div>
+      <!-- <div class="event-meta"><span>Semester End</span><span>Team Event</span></div> -->
+    </div>
+    <div class="event-card">
+      <!-- <div class="event-tag">Speaker</div> -->
+      <div class="event-title">Ideathon</div>
+      <div class="event-desc">Ideathon 2025 is a dynamic event where creativity meets innovation. Participants turn ideas into actionable solutions through multiple rounds, collaborate with peers, and compete for exciting rewards.</div>
+      <!-- <div class="event-meta"><span>Monthly</span><span>Open to All</span></div> -->
+    </div>
+    <div class="event-card">
+      <!-- <div class="event-tag">Initiative</div> -->
+      <div class="event-title">Guest Lecture</div>
+      <div class="event-desc">Guest Lecture is an exclusive session featuring industry experts who share insights on financial markets, wealth management, and investment strategies, helping participants gain practical knowledge and a deeper understanding of finance.</div>
+      <!-- <div class="event-meta"><span>Semester Start</span><span>All Branches</span></div> -->
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TEAM ═══ -->
+<section id="team">
+  <div class="inner">
+    <div class="section-header reveal">
+      <div>
+        <div class="section-label">The People</div>
+        <h2 class="section-title"> Team </h2>
+      </div>
+    </div>
+    <div class="team-grid reveal">
+      <div class="team-card">
+        <div class="team-avatar">AG</div>
+        <div class="team-name">Ayush Gautam</div>
+        <div class="team-role">President</div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">SC</div>
+        <div class="team-name">Shriyansh Chourasiya</div>
+        <div class="team-role">Vice President(Admin)</div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">KC</div>
+        <div class="team-name">Karan Choudhary</div>
+        <div class="team-role">Vice President(Management)</div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">PA</div>
+        <div class="team-name">Prachi Agarwal</div>
+        <div class="team-role">General Secretary</div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">MS</div>
+        <div class="team-name">Mayank Suryawanshi</div>
+        <div class="team-role">Treasurer</div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">AT</div>
+        <div class="team-name">Ankita Tyagi</div>
+        <div class="team-role">Mentor</div>
+      </div>
+     
+      
+      
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact">
+  <div class="about-label reveal" style="text-align:center">Get In Touch</div>
+  <h2 class="contact-title reveal">Ready to invest<br/><em>in yourself?</em></h2>
+  <p class="contact-body reveal">Join FiNIT and start your finance journey. Fill in the form and we'll reach out with the next steps.</p>
+  <form class="contact-form reveal" onsubmit="handleSubmit(event)">
+    <div class="form-row">
+      <div class="form-group">
+        <label>First Name</label>
+        <input type="text" placeholder="Arjun" required/>
+      </div>
+      <div class="form-group">
+        <label>Last Name</label>
+        <input type="text" placeholder="Kapoor" required/>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" placeholder="you@nit.ac.in" required/>
+    </div>
+    <div class="form-group">
+      <label>Phone </label>
+      <input type="text" placeholder="9123456789"> 
+    </div>
+    <div class="form-group">
+      <label>Message (optional)</label>
+      <textarea rows="4" placeholder="Tell us about yourself..."></textarea>
+    </div>
+    <button type="submit" class="form-submit" id="submitBtn">Send Message</button>
+  </form>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="footer-logo">FiNIT</div>
+  <div class="footer-copy">© 2025 FiNIT — Finance &amp; Investment Society</div>
+  <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</footer>
+
+<script>
+  // ── Preloader ──
+  const tickerTexts = [
+    'NIFTY 24,380.50 ▲ 1.2%',
+    'SENSEX 80,248.00 ▲ 0.9%',
+    'RELIANCE ₹2,940 ▲ 1.5%',
+    'TCS ₹3,810 ▼ 0.3%',
+    'HDFC ₹1,650 ▲ 0.7%',
+  ];
+  let ti = 0;
+  const preTicker = document.getElementById('preTicker');
+  const tickerInterval = setInterval(() => {
+    ti = (ti + 1) % tickerTexts.length;
+    preTicker.textContent = tickerTexts[ti];
+  }, 500);
+
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      clearInterval(tickerInterval);
+      document.getElementById('preloader').classList.add('hidden');
+      document.getElementById('navbar').classList.add('visible');
+    }, 2800);
+  });
+
+  // ── Ticker tape ──
+  const tickerData = [
+    { sym: 'NIFTY', val: '24,380.50', chg: '+1.2%', up: true },
+    { sym: 'SENSEX', val: '80,248', chg: '+0.9%', up: true },
+    { sym: 'RELIANCE', val: '₹2,940', chg: '+1.5%', up: true },
+    { sym: 'TCS', val: '₹3,810', chg: '-0.3%', up: false },
+    { sym: 'HDFC', val: '₹1,650', chg: '+0.7%', up: true },
+    { sym: 'GOLD', val: '₹71,200', chg: '+0.4%', up: true },
+    { sym: 'USD/INR', val: '83.42', chg: '-0.1%', up: false },
+    { sym: 'INFOSYS', val: '₹1,572', chg: '+1.1%', up: true },
+    { sym: 'BTC', val: '$68,200', chg: '+2.3%', up: true },
+  ];
+  const tickerEl = document.getElementById('ticker');
+  // Double for seamless loop
+  [...tickerData, ...tickerData].forEach(t => {
+    const span = document.createElement('span');
+    span.className = 'ticker-item';
+    span.innerHTML = `<span class="sym">${t.sym}</span> ${t.val} <span class="${t.up ? 'up' : 'dn'}">${t.chg}</span>`;
+    tickerEl.appendChild(span);
+  });
+
+  // ── Nav hamburger ──
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+  function closeMobile() {
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+  }
+
+  // ── Scroll reveal ──
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in-view'); }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+  reveals.forEach(r => observer.observe(r));
+
+  // ── Cursor glow ──
+  const glow = document.getElementById('glow');
+  document.addEventListener('mousemove', e => {
+    glow.style.left = e.clientX + 'px';
+    glow.style.top = e.clientY + 'px';
+  });
+
+  // ── Form submit ──
+  function handleSubmit(e) {
+    e.preventDefault();
+    const btn = document.getElementById('submitBtn');
+    btn.textContent = 'Sending...';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.textContent = '✓ Message Sent!';
+      btn.style.background = 'var(--lime)';
+      setTimeout(() => {
+        btn.textContent = 'Send Message';
+        btn.style.background = '';
+        btn.disabled = false;
+        e.target.reset();
+      }, 3000);
+    }, 1200);
+  }
+
+  // ── Nav scroll shrink ──
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 60) {
+      navbar.style.height = '56px';
+    } else {
+      navbar.style.height = '70px';
+    }
+  });
+</script>
+</body>
+</html>
